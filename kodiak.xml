@@ -2,6 +2,7 @@
 
 <manifest>
   <remote name="pixel11" fetch="https://github.com/spacecraft-evo/" revision="cnb" />
+  <remote name="luuxis" fetch="https://github.com/luuxis/" revision="master" />
 
   <project path="device/google/malibu" name="device_google_malibu" remote="pixel11" />
   <project path="device/google/spacecraft" name="device_google_spacecraft" remote="pixel11" />
@@ -9,4 +10,6 @@
   <project path="device/google/kodiak" name="device_google_kodiak" remote="pixel11" />
   <project path="device/google/gs-common" name="device_google_gs-common" remote="evo-devices" />
   <project path="packages/apps/PixelParts" name="packages_apps_PixelParts" remote="evo-devices" />
+
+  <project path="vendor/evolution-priv/keys" name="evolution-priv_keys" remote="luuxis" />
 </manifest>
